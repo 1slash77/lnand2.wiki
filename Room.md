@@ -16,7 +16,8 @@ implementation "androidx.room:room-ktx:$room_version"
 ***
 1. Data class to represent a table
 2. Dao interface
-3. ViewModel
+3. AppDatabase
+4. ViewModel
 
 
 ***
@@ -52,24 +53,40 @@ interface ScheduleDao {
     fun getByStopName(stopName: String): Flow<List<Schedule>>
 ```
 
-### 2. Dao interface
+### 3. AppDatabase
 ```kotlin
 /**
- * Provides access to read/write operations on the schedule table.
- * Used by the view models to format the query results for use in the UI.
+ * Defines a database and specifies data tables that will be used.
+ * Version is incremented as new tables/columns are added/removed/changed.
+ * You can optionally use this class for one-time setup, such as pre-populating a database.
  */
-@Dao
-interface ScheduleDao {
+@Database(entities = arrayOf(Schedule::class), version = 1)
+abstract class AppDatabase: RoomDatabase() {
+    abstract fun scheduleDao(): ScheduleDao
 
-    @Query("SELECT * FROM schedule ORDER BY arrival_time ASC")
-    fun getAll(): Flow<List<Schedule>>
+    companion object {
+        @Volatile
+        private var INSTANCE: AppDatabase? = null
 
-    @Query("SELECT * FROM schedule WHERE stop_name = :stopName ORDER BY arrival_time ASC")
-    fun getByStopName(stopName: String): Flow<List<Schedule>>
+        fun getDatabase(context: Context): AppDatabase {
+            return INSTANCE ?: synchronized(this) {
+                val instance = Room.databaseBuilder(
+                    context,
+                    AppDatabase::class.java,
+                    "app_database")
+                    .createFromAsset("database/bus_schedule.db")
+                    .build()
+                INSTANCE = instance
+
+                instance
+            }
+        }
+    }
+}
 ```
 
 
-### 3. ViewModel
+### 4. ViewModel
 ```kotlin
 class BusScheduleViewModel(private val scheduleDao: ScheduleDao): ViewModel() {
 
