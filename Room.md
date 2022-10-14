@@ -16,12 +16,12 @@ implementation "androidx.room:room-ktx:$room_version"
 ***
 1. Data class to represent a table
 2. Dao interface
-
+3. ViewModel
 
 
 ***
 
-### Data class to represent a table
+### 1. Data class to represent a table
 ```kotlin
 /**
  * Represents a single table in the database. Each row is a separate instance of the Schedule class.
@@ -36,7 +36,7 @@ data class Schedule(
 )
 ```
 
-### Dao interface
+### 2. Dao interface
 ```kotlin
 /**
  * Provides access to read/write operations on the schedule table.
@@ -50,4 +50,45 @@ interface ScheduleDao {
 
     @Query("SELECT * FROM schedule WHERE stop_name = :stopName ORDER BY arrival_time ASC")
     fun getByStopName(stopName: String): Flow<List<Schedule>>
+```
+
+### 2. Dao interface
+```kotlin
+/**
+ * Provides access to read/write operations on the schedule table.
+ * Used by the view models to format the query results for use in the UI.
+ */
+@Dao
+interface ScheduleDao {
+
+    @Query("SELECT * FROM schedule ORDER BY arrival_time ASC")
+    fun getAll(): Flow<List<Schedule>>
+
+    @Query("SELECT * FROM schedule WHERE stop_name = :stopName ORDER BY arrival_time ASC")
+    fun getByStopName(stopName: String): Flow<List<Schedule>>
+```
+
+
+### 3. ViewModel
+```kotlin
+class BusScheduleViewModel(private val scheduleDao: ScheduleDao): ViewModel() {
+
+    fun fullSchedule(): Flow<List<Schedule>> = scheduleDao.getAll()
+
+    fun scheduleForStopName(name: String): Flow<List<Schedule>> = scheduleDao.getByStopName(name)
+}
+
+class BusScheduleViewModelFactory(
+    private val scheduleDao: ScheduleDao
+) : ViewModelProvider.Factory {
+    override fun <T : ViewModel> create(modelClass: Class<T>): T {
+        if (modelClass.isAssignableFrom(BusScheduleViewModel::class.java)) {
+            @Suppress("UNCHECKED_CAST")
+            return BusScheduleViewModel(scheduleDao) as T
+        }
+        throw IllegalArgumentException("Unknown ViewModel class")
+    }
+}
+```
+
 
