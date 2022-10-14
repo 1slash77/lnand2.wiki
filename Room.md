@@ -17,7 +17,8 @@ implementation "androidx.room:room-ktx:$room_version"
 1. Data class to represent a table
 2. Dao interface
 3. AppDatabase
-4. ViewModel
+4. Application
+5. ViewModel
 
 
 ***
@@ -86,7 +87,18 @@ abstract class AppDatabase: RoomDatabase() {
 ```
 
 
-### 4. ViewModel
+### 4. Application
+```kotlin
+class BusScheduleApplication : Application() {
+    val database: AppDatabase by lazy { AppDatabase.getDatabase(this) }
+}
+
+AndroidManifest.xml
+    <application
+        android:name="com.example.busschedule.BusScheduleApplication"
+```
+
+### 5. ViewModel
 ```kotlin
 class BusScheduleViewModel(private val scheduleDao: ScheduleDao): ViewModel() {
 
@@ -107,5 +119,4 @@ class BusScheduleViewModelFactory(
     }
 }
 ```
-
 
