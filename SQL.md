@@ -1,4 +1,4 @@
-# SQL
+
 
 ```
 SELECT * FROM park
