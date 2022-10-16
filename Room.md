@@ -258,7 +258,7 @@ class ItemListAdapter(private val onItemClicked: (item: Item) -> Unit) :
  * Main fragment displaying details for all items in the database.
  */
 class ItemListFragment : Fragment() {
-'''
+```
 <details>
   <summary>Click me</summary>
 ```kotlin
@@ -279,7 +279,7 @@ class ItemListFragment : Fragment() {
         _binding = ItemListFragmentBinding.inflate(inflater, container, false)
         return binding.root
     }
-'''
+```
 </details>
 ```kotlin
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
