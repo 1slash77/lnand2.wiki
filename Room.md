@@ -106,13 +106,13 @@ abstract class ItemRoomDatabase : RoomDatabase() {
 
 ### 4. Application
 ```kotlin
-class BusScheduleApplication : Application() {
-    val database: AppDatabase by lazy { AppDatabase.getDatabase(this) }
+class InventoryApplication : Application() {
+    val database: ItemRoomDatabase by lazy {ItemRoomDatabase.getDatabase(this)}
 }
 
-AndroidManifest.xml
+--- AndroidManifest.xml ---
     <application
-        android:name="com.example.busschedule.BusScheduleApplication"
+        android:name="com.example.inventory.InventoryApplication"
 ```
 
 ### 5. ViewModel
