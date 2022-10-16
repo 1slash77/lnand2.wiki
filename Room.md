@@ -261,7 +261,7 @@ class ItemListFragment : Fragment() {
 ```
 
 <details>
-  <summary>Click me</summary>
+  <summary>...</summary>
 
 ```kotlin
     private var _binding: ItemListFragmentBinding? = null
@@ -294,9 +294,9 @@ class ItemListFragment : Fragment() {
         }
         binding.recyclerView.adapter = adapter
 
-        /**
-         * IMPORTANT - Observer for items for update a list of items
-         */        
+/**
+* IMPORTANT - Observer for items for update a list of items
+*/        
         viewModel.allItems.observe(this.viewLifecycleOwner) { items ->
             items.let{
                 adapter.submitList(it)
