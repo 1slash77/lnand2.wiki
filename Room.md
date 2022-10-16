@@ -30,12 +30,19 @@ implementation "androidx.room:room-ktx:$room_version"
  * Each property corresponds to a column. Additionally, an ID is needed as a unique identifier for
  * each row in the database.
  */
-@Entity
-data class Schedule(
-    @PrimaryKey val id: Int,
-    @NonNull @ColumnInfo(name = "stop_name") val stopName: String,
-    @NonNull @ColumnInfo(name = "arrival_time") val arrivalTime: Int
-)
+@Entity(tableName = "item")
+data class Item (
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    @ColumnInfo(name = "name")
+    val itemName: String,
+    @ColumnInfo(name = "price")
+    val itemPrice: Double,
+    @ColumnInfo(name = "quantity")
+    val quantityInStock: Int){
+}
+
+fun Item.getFormattedPrice(): String = NumberFormat.getCurrencyInstance().format(itemPrice)
 ```
 
 ### 2. Dao interface
@@ -45,13 +52,22 @@ data class Schedule(
  * Used by the view models to format the query results for use in the UI.
  */
 @Dao
-interface ScheduleDao {
+interface ItemDao {
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(item: Item)
 
-    @Query("SELECT * FROM schedule ORDER BY arrival_time ASC")
-    fun getAll(): Flow<List<Schedule>>
+    @Update
+    suspend fun update(item: Item)
 
-    @Query("SELECT * FROM schedule WHERE stop_name = :stopName ORDER BY arrival_time ASC")
-    fun getByStopName(stopName: String): Flow<List<Schedule>>
+    @Delete
+    suspend fun delete(item: Item)
+
+    @Query("SELECT * from item WHERE id = :id")
+    fun getItem(id: Int): Flow<Item>
+
+    @Query("SELECT * from item ORDER BY name ASC")
+    fun getItems(): Flow<List<Item>>
+}
 ```
 
 ### 3. AppDatabase
@@ -61,25 +77,26 @@ interface ScheduleDao {
  * Version is incremented as new tables/columns are added/removed/changed.
  * You can optionally use this class for one-time setup, such as pre-populating a database.
  */
-@Database(entities = arrayOf(Schedule::class), version = 1)
-abstract class AppDatabase: RoomDatabase() {
-    abstract fun scheduleDao(): ScheduleDao
+@Database(entities = [Item::class], version = 1, exportSchema = false)
+abstract class ItemRoomDatabase : RoomDatabase() {
+
+    abstract fun itemDao(): ItemDao
 
     companion object {
         @Volatile
-        private var INSTANCE: AppDatabase? = null
-
-        fun getDatabase(context: Context): AppDatabase {
+        private var INSTANCE: ItemRoomDatabase? = null
+        @OptIn(InternalCoroutinesApi::class)
+        fun getDatabase(context: Context): ItemRoomDatabase {
             return INSTANCE ?: synchronized(this) {
                 val instance = Room.databaseBuilder(
-                    context,
-                    AppDatabase::class.java,
-                    "app_database")
-                    .createFromAsset("database/bus_schedule.db")
+                    context.applicationContext,
+                    ItemRoomDatabase::class.java,
+                    "item_database"
+                )
+                    .fallbackToDestructiveMigration()
                     .build()
                 INSTANCE = instance
-
-                instance
+                return instance
             }
         }
     }
