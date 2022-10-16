@@ -259,8 +259,10 @@ class ItemListAdapter(private val onItemClicked: (item: Item) -> Unit) :
  */
 class ItemListFragment : Fragment() {
 ```
+
 <details>
   <summary>Click me</summary>
+
 ```kotlin
     private var _binding: ItemListFragmentBinding? = null
     private val binding get() = _binding!!
@@ -281,6 +283,7 @@ class ItemListFragment : Fragment() {
     }
 ```
 </details>
+
 ```kotlin
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
