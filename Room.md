@@ -211,50 +211,39 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
 ```
 ### 6. ListAdapter
 ```kotlin
-class BusStopAdapter(
-    private val onItemClicked: (Schedule) -> Unit
-) : ListAdapter<Schedule, BusStopAdapter.BusStopViewHolder>(DiffCallback) {
+class ItemListAdapter(private val onItemClicked: (item: Item) -> Unit) :
+    ListAdapter<Item, ItemListAdapter.ItemViewHolder>(DiffCallback) {
 
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ItemViewHolder {
+        return ItemViewHolder(ItemListItemBinding.inflate(LayoutInflater.from(parent.context)))
+    }
+
+    override fun onBindViewHolder(holder: ItemViewHolder, position: Int) {
+        val item = getItem(position)
+        holder.itemView.setOnClickListener {
+            onItemClicked(item)
+        }
+        holder.bind(item)
+    }
+
+    class ItemViewHolder(private val binding: ItemListItemBinding) : RecyclerView.ViewHolder(binding.root) {
+        fun bind(item: Item) {
+            binding.apply {
+                itemName.text = item.itemName
+                itemPrice.text = item.getFormattedPrice()
+                itemQuantity.text = item.quantityInStock.toString()
+            }
+        }
+    }
     companion object {
-        private val DiffCallback = object : DiffUtil.ItemCallback<Schedule>() {
-            override fun areItemsTheSame(oldItem: Schedule, newItem: Schedule): Boolean {
+        private val DiffCallback = object : DiffUtil.ItemCallback<Item>() {
+            override fun areItemsTheSame(oldItem: Item, newItem: Item): Boolean {
                 return [oldItem.id](http://olditem.id/) == [newItem.id](http://newitem.id/)
             }
 
-            override fun areContentsTheSame(oldItem: Schedule, newItem: Schedule): Boolean {
+            override fun areContentsTheSame(oldItem: Item, newItem: Item): Boolean {
                 return oldItem == newItem
             }
-        }
-    }
-
-    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): BusStopViewHolder {
-        val viewHolder = BusStopViewHolder(
-            BusStopItemBinding.inflate(
-                LayoutInflater.from( parent.context),
-                parent,
-                false
-            )
-        )
-        viewHolder.itemView.setOnClickListener {
-            val position = viewHolder.adapterPosition
-            onItemClicked(getItem(position))
-        }
-        return viewHolder
-    }
-
-    override fun onBindViewHolder(holder: BusStopViewHolder, position: Int) {
-        holder.bind(getItem(position))
-    }
-
-    class BusStopViewHolder(
-        private var binding: BusStopItemBinding
-    ): RecyclerView.ViewHolder(binding.root) {
-        @SuppressLint("SimpleDateFormat")
-        fun bind(schedule: Schedule) {
-            binding.stopNameTextView.text = schedule.stopName
-            binding.arrivalTimeTextView.text = SimpleDateFormat(
-                "h:mm a").format(Date(schedule.arrivalTime.toLong() * 1000)
-            )
         }
     }
 }
