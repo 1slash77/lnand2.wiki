@@ -259,6 +259,9 @@ class ItemListAdapter(private val onItemClicked: (item: Item) -> Unit) :
  */
 class ItemListFragment : Fragment() {
 
+<details>
+  <summary>Click me</summary>
+
     private var _binding: ItemListFragmentBinding? = null
     private val binding get() = _binding!!
 
@@ -276,7 +279,7 @@ class ItemListFragment : Fragment() {
         _binding = ItemListFragmentBinding.inflate(inflater, container, false)
         return binding.root
     }
-
+</details>
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
@@ -304,3 +307,4 @@ class ItemListFragment : Fragment() {
         }
     }
 }
+```
