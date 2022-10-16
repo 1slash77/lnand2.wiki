@@ -24,3 +24,18 @@ private val viewModel: InventoryViewModel by activityViewModels {
    )
 }
 ```
+
+### DiffCallback for ListAdapter
+```kotlin
+companion object {
+        private val DiffCallback = object : DiffUtil.ItemCallback<Item>() {
+            override fun areItemsTheSame(oldItem: Item, newItem: Item): Boolean {
+                return [oldItem.id](http://olditem.id/) == [newItem.id](http://newitem.id/)
+            }
+
+            override fun areContentsTheSame(oldItem: Item, newItem: Item): Boolean {
+                return oldItem == newItem
+            }
+        }
+    }
+```
