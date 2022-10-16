@@ -19,7 +19,8 @@ implementation "androidx.room:room-ktx:$room_version"
 3. AppDatabase
 4. Application
 5. ViewModel
-
+6. ListAdapter
+7. ItemListFragment
 
 ***
 
@@ -251,7 +252,7 @@ class ItemListAdapter(private val onItemClicked: (item: Item) -> Unit) :
 
 
 
-### 6. ItemListFragment
+### 7. ItemListFragment
 ```kotlin
 /**
  * Main fragment displaying details for all items in the database.
@@ -289,9 +290,9 @@ class ItemListFragment : Fragment() {
          * IMPORTANT - Observer for items for update a list of items
          */        
         viewModel.allItems.observe(this.viewLifecycleOwner) { items ->
-                    items.let{
-                        adapter.submitList(it)
-                    }
+            items.let{
+                adapter.submitList(it)
+            }
          }
 
         binding.recyclerView.layoutManager = LinearLayoutManager(this.context)
