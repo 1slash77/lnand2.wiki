@@ -319,6 +319,12 @@ class ItemListFragment : Fragment() {
             }
          }
 
+```
+<details>
+<summary>...</summary>
+
+```kotlin
+
         binding.recyclerView.layoutManager = LinearLayoutManager(this.context)
         binding.floatingActionButton.setOnClickListener {
             val action = ItemListFragmentDirections.actionItemListFragmentToAddItemFragment(
@@ -327,5 +333,10 @@ class ItemListFragment : Fragment() {
             this.findNavController().navigate(action)
         }
     }
+
+```
+</details>
+
+```kotlin
 }
 ```
