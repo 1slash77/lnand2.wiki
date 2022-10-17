@@ -151,10 +151,12 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
             updateItem(newItem)
         }
     }
+
 ```
 
 <details>
-  <summary>...</summary>    
+  <summary>...</summary>  
+  
 ```kotlin
 
     private fun getNewItemEntry(itemName: String, itemPrice: String, itemCount: String): Item {
@@ -214,6 +216,7 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
         }
     }
 ```
+
 </details>
 
 ``` kotlin
