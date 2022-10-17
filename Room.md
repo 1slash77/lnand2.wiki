@@ -353,7 +353,7 @@ class ItemDetailFragment : Fragment() {
 
 ```
 <details>
-<summaru>...</summaru>
+<summary>...</summary>
 
 ```kotlin
     private val viewModel: InventoryViewModel by activityViewModels {
@@ -404,7 +404,7 @@ class ItemDetailFragment : Fragment() {
 ```
 
 <details>
-<summaru>...</summaru>
+<summary>...</summary>
 
 ```kotlin
     /**
