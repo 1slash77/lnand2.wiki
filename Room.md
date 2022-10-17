@@ -447,7 +447,7 @@ class ItemDetailFragment : Fragment() {
     }
 
 ```
-<details>
+</details>
 
 ```kotlin
 }
