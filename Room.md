@@ -128,6 +128,32 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
         }
     }
 
+    fun retrieveItem(id: Int): LiveData<Item> {
+        return itemDao.getItem(id).asLiveData()
+    }
+    
+    private fun updateItem(item: Item) {
+        viewModelScope.launch {
+            itemDao.update(item)
+        }
+    }
+
+    fun deleteItem(item: Item) {
+        viewModelScope.launch {
+            itemDao.delete(item)
+        }
+    }
+    
+    fun sellItem(item: Item) {
+        if (item.quantityInStock > 0) {
+//Interesting operator item.copy             
+            val newItem = item.copy(quantityInStock = item.quantityInStock - 1)
+            updateItem(newItem)
+        }
+    }
+
+<details>
+  <summary>...</summary>    
     private fun getNewItemEntry(itemName: String, itemPrice: String, itemCount: String): Item {
         return Item(
             itemName = itemName,
@@ -147,32 +173,9 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
         }
         return true
     }
-
-    fun retrieveItem(id: Int): LiveData<Item> {
-        return itemDao.getItem(id).asLiveData()
-    }
-
-    private fun updateItem(item: Item) {
-        viewModelScope.launch {
-            itemDao.update(item)
-        }
-    }
-
-    fun sellItem(item: Item) {
-        if (item.quantityInStock > 0) {
-            val newItem = item.copy(quantityInStock = item.quantityInStock - 1)
-            updateItem(newItem)
-        }
-    }
-
+    
     fun isStockAvailable(item: Item): Boolean {
         return (item.quantityInStock > 0)
-    }
-
-    fun deleteItem(item: Item) {
-        viewModelScope.launch {
-            itemDao.delete(item)
-        }
     }
 
     private fun getUpdatedItemEntry(
@@ -197,8 +200,7 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
         val updatedItem = getUpdatedItemEntry(itemId, itemName, itemPrice, itemCount)
         updateItem(updatedItem)
     }
-
-
+    
     class InventoryViewModelFactory(private val dao: ItemDao): ViewModelProvider.Factory {
         override fun <T : ViewModel?> create(modelClass: Class<T>): T {
             if (modelClass.isAssignableFrom(InventoryViewModel::class.java)) {
@@ -208,6 +210,7 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
             throw IllegalArgumentException("Unknown ViewModel class")
         }
     }
+</details>
 }
 ```
 ### 6. ListAdapter
