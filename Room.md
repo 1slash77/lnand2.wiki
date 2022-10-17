@@ -156,6 +156,7 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
 <details>
   <summary>...</summary>    
 ```kotlin
+
     private fun getNewItemEntry(itemName: String, itemPrice: String, itemCount: String): Item {
         return Item(
             itemName = itemName,
@@ -212,10 +213,15 @@ class InventoryViewModel(private val itemDao: ItemDao) : ViewModel() {
             throw IllegalArgumentException("Unknown ViewModel class")
         }
     }
+```
+</details>
+
+``` kotlin
+
 }
 ```
 
-</details>
+
 
 ### 6. ListAdapter
 ```kotlin
