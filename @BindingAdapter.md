@@ -81,3 +81,40 @@ fun bindStatus(statusImageView: ImageView,
     app:layout_constraintTop_toTopOf="parent"
     app:marsApiStatus="@{viewModel.status}" />
 ```
+
+3. In RecylerView
+```kotlin
+class AmphibianViewModel : ViewModel() {
+
+...
+    private val _amphibians = MutableLiveData<List<Amphibian>>()
+    val amphibians: LiveData<List<Amphibian>> = _amphibians
+...
+}
+```
+
+```kotlin
+/**
+ * Updates the data shown in the [RecyclerView]
+ */
+@BindingAdapter("listData")
+fun bindRecyclerView(recyclerView: RecyclerView, data: List<Amphibian>?) {
+    val adapter = recyclerView.adapter as AmphibianListAdapter
+    adapter.submitList(data)
+}
+```
+
+'''xml
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:listitem="@layout/list_view_item"
+            app:listData = "@{viewModel.amphibians}"
+            />
+'''
+
