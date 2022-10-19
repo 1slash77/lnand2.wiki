@@ -2,7 +2,7 @@ Binding Adapters are annotated methods used to create custom setters for custom 
 
 To do something more complex than simply calling a setter on the Image view, that sets an drawable image. Consider loading images off the UI thread (main thread), from the internet. 
 
-### 1. First, choose a custom attribute to assign the image to an **ImageView**. In the following example it is **imageUrl**.
+1. First, choose a custom attribute to assign the image to an **ImageView**. In the following example it is **imageUrl**.
 
 ```kotlin
 <ImageView
@@ -31,7 +31,7 @@ The **@BindingAdapter** annotation takes the attribute name as its parameter.
 
 In the **bindImage** method, the first method parameter is the type of the target View and the second is the value being set to the attribute.
 
-### 2. Error status
+2. Error status
 
 ```kotlin
 private fun getMarsPhotos() {
@@ -82,7 +82,7 @@ fun bindStatus(statusImageView: ImageView,
     app:marsApiStatus="@{viewModel.status}" />
 ```
 
-### 3. In RecylerView
+3. In RecylerView
 ```kotlin
 class AmphibianViewModel : ViewModel() {
 
