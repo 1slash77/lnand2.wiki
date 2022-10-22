@@ -45,12 +45,14 @@ class BlurWorker(ctx: Context, params: WorkerParameters) : Worker(ctx, params) {
 
 ```
 
+
 ```kotlin 
 
 class BlurViewModel(application: Application) : ViewModel() {
 
     private val workManager = WorkManager.getInstance(application)
-    internal val outputWorkInfos: LiveData<List<WorkInfo>> = workManager.getWorkInfosByTagLiveData(TAG_OUTPUT)
+    internal val outputWorkInfos: LiveData<List<WorkInfo>> 
+                     = workManager.getWorkInfosByTagLiveData(TAG_OUTPUT)
 
 ```
 <details><summary>{...}</summary>
