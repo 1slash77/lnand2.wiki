@@ -8,6 +8,7 @@ dependencies {
 ```
 You should get the most current stable version of work-runtime-ktx from [here](https://developer.android.com/jetpack/androidx/releases/work) and put the correct version in.
 
+### Worker 
 
 ```kotlin
 class BlurWorker(ctx: Context, params: WorkerParameters) : Worker(ctx, params) {
@@ -45,6 +46,7 @@ class BlurWorker(ctx: Context, params: WorkerParameters) : Worker(ctx, params) {
 
 ```
 
+### ViewModel
 
 ```kotlin 
 
@@ -176,8 +178,8 @@ class BlurViewModelFactory(private val application: Application) : ViewModelProv
 }
 
 ```
- 
- 
+
+### Activity
 
 ```kotlin
 class BlurActivity : AppCompatActivity() {
@@ -190,7 +192,7 @@ class BlurActivity : AppCompatActivity() {
 
 ```
 
-<details><summar>{...}</summary>
+<details><summary>{...}</summary>
 
 ```kotlin
         binding = ActivityBlurBinding.inflate(layoutInflater)
