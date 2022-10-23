@@ -8,6 +8,7 @@ dependencies {
 }
 
 ```
-You can find the latest version number of the Coroutines library to substitute for "x.x.x" on the [Kotlin Coroutines releases page](https://github.com/Kotlin/kotlinx.coroutines/releases).
+You can find the latest version number of the Coroutines library to substitute for "x.x.x" 
+on the [Kotlin Coroutines releases page](https://github.com/Kotlin/kotlinx.coroutines/releases).
 
 
