@@ -3,12 +3,12 @@
 ```kotlin
 dependencies {
   ...
-  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:x.x.x"
-  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:x.x.x"
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4"
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4"
 }
 
 ```
-You can find the latest version number of the Coroutines library to substitute for "x.x.x" 
-on the [Kotlin Coroutines releases page](https://github.com/Kotlin/kotlinx.coroutines/releases).
+As on 23-Oct-2022, the latest release is 1.6.4  
+Check the latest [Kotlin Coroutines releases page](https://github.com/Kotlin/kotlinx.coroutines/releases).
 
 
