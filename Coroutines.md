@@ -10,5 +10,9 @@ dependencies {
 ```
 As on 23-Oct-2022, the latest release is 1.6.4  
 Check the latest [Kotlin Coroutines releases page](https://github.com/Kotlin/kotlinx.coroutines/releases).
-
+  
+Scopes:
+* GlobalScope - within an app lifecycle
+* lifecycleScope - within an activity lifecycle
+* viewModelScope - within ViewModel lifecycle
 
