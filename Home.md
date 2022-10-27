@@ -7,3 +7,6 @@
 [Android Architecture Components SAMPLES](https://github.com/android/architecture-components-samples)
 
 [Guide to background work](https://developer.android.com/guide/background/)
+
+
+![](https://developer.android.com/static/codelabs/android-room-with-a-view-kotlin/img/a70aca8d4b737712.png)
