@@ -45,6 +45,7 @@ class LogApplication : Application() {
 ```kotlin
 @AndroidEntryPoint
 class LogsFragment : Fragment() {
+    //Warning: Fields injected by Hilt cannot be private.    
     @Inject lateinit var logger: LoggerLocalDataSource
     @Inject lateinit var dateFormatter: DateFormatter
       
