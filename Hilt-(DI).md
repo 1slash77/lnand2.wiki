@@ -1,6 +1,6 @@
 [Guide](https://developer.android.com/codelabs/android-hilt?hl=en#2)
   
-Dependencies:
+### Dependencies
 
 ```kotlin
 // Project build.gradle
@@ -24,6 +24,31 @@ dependencies {
     ...
     implementation "com.google.dagger:hilt-android:$hilt_version"
     kapt "com.google.dagger:hilt-android-compiler:$hilt_version"
+}
+
+```
+  
+  
+  
+### Hilt in your Application class
+
+```kotlin
+@HiltAndroidApp
+class LogApplication : Application() {
+    ...
+}
+
+```
+
+### Filed injection
+
+```kotlin
+@AndroidEntryPoint
+class LogsFragment : Fragment() {
+    @Inject lateinit var logger: LoggerLocalDataSource
+    @Inject lateinit var dateFormatter: DateFormatter
+      
+...
 }
 
 ```
