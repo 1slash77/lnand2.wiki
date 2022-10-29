@@ -53,3 +53,12 @@ class LogsFragment : Fragment() {
 }
 
 ```
+
+### How to annotate instance
+
+```kotlin
+class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
+    ...
+}
+
+```
