@@ -1,4 +1,6 @@
-[Guide](https://developer.android.com/codelabs/android-hilt?hl=en#2)
+[Lesson](https://developer.android.com/codelabs/android-hilt?hl=en#2)
+  
+[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
   
 ### Dependencies
 
