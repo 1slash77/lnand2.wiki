@@ -4,6 +4,8 @@
   
 [Component scopes](https://developer.android.com/training/dependency-injection/hilt-android#component-scopes)
   
+[Component hierarchy](https://developer.android.com/training/dependency-injection/hilt-android#component-hierarchy)
+  
   
 <details>
 <summary>Dependencies {...}</summary>
