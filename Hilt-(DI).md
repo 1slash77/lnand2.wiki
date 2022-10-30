@@ -2,7 +2,11 @@
   
 [Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
   
-### Dependencies
+[Component scopes](https://developer.android.com/training/dependency-injection/hilt-android#component-scopes)
+  
+  
+<details>
+<summary>Dependencies {...}</summary>
 
 ```kotlin
 // Project build.gradle
@@ -29,7 +33,7 @@ dependencies {
 }
 
 ```
-  
+</details>  
   
   
 ### Hilt in your Application class
