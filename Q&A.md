@@ -1,3 +1,5 @@
+[Areas to learn](https://github.com/1slash77/lnand2/wiki/Areas-to-learn)
+  
 |N|Question|Area|Answer|
 |-|-|-|-|
 |1|Что делает оператор === (три равно)? |Kotlin|=== сравнивает ссылки, == сравнивает структуру через a?.equals(b) ?: (b === null)|
