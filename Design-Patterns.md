@@ -37,3 +37,6 @@ class DeliveryFactory() {
 
 
 ## Abstract Factory
+Abstract Factory is a creational design pattern that lets you produce families of related objects without specifying their concrete classes.
+  
+Абстрактная фабрика — это порождающий паттерн проектирования, который позволяет создавать семейства связанных объектов, не привязываясь к конкретным классам создаваемых объектов.
