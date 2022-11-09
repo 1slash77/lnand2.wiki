@@ -3,6 +3,37 @@
 **[Abstract Factory](#abstract-factory)**<br>
 
 
-# Factory Method
+***
 
-# Abstract Factory
+## Factory Method
+Factory Method is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.
+  
+Фабричный метод позволяет создавать объект с базовым интерфейсом, а дочерние классы могут изменить тип создаваемого объекта.
+
+```kotlin
+interface Transport {
+    fun getName(): String
+}
+
+class RoadTransport(): Transport {
+    override fun getName() = "road"
+}
+
+class SeaTransport(): Transport {
+    override fun getName() = "sea"
+}
+
+class DeliveryFactory() {
+    fun getTransport(): Transport {
+        return when(Random.nextInt(1,10)) {
+            in(1..4) -> RoadTransport()
+            else -> SeaTransport()
+        }
+    }
+}
+
+```
+
+
+
+## Abstract Factory
