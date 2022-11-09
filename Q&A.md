@@ -11,3 +11,12 @@
 |7|Что означает аттрибут exported у компонента в манифесте?|Android|true - этот компонент может быть вызван извне приложения|
 |8|Чем отличаются друг от друга dp, sp и px dp или Density-independent Pixel?|Android|dpi - Dots Per Inch <br> pt - 1/72 of an inch <br> 1dp - one pixel on 160dpi screen <br> sp - Scaleable Pixel like the dp unit, but it is also scaled by the user's font size preference. <br> px = dp * (dpi / 160)|
 |9|В чём отличие targetSdkVersion от minSdkVersion и compileSdkVersion?|Android|- min sdk ver - earliest sdk ver that you app can run on <br> - compile sdk ver - this version will be used for compiling <br> - targer sdk ver - a version of android your app is target to be launched|
+|10|Кастомные вьюхи в Android. Нужно учить жизненный цикл, основные методы по отрисовке.|Android||
+|11|Типы ссылок в Java/Kotlin. Нет опыта работы с ними, а надо бы :)|Kotlin||
+|12|Как работает связка Handler - Looper - MessageQueue? Для каких целей применяется.|Android||
+|13|Работа с примитивами и обертками. Как происходит конвертация между int и Integer и другими аналогами.|Kotlin||
+|14|Повторить модификаторы доступа в Java и Kotlin. Чем отличается internal от package-private?|Kotlin||
+|15|Способы синхронизации потоков и атомарный доступ до переменных в многопоточном окружении.|Kotlin||
+|16|Паттерны проектирования повторить. Абстрактная фабрика, Итератор. Чем отличается Абстрактная Фабрика от Фабричного Метода.|Design||
+|17|Прочитать про SOLID, KISS, DRY и другие принципы разработки.|Design||
+|18||||
