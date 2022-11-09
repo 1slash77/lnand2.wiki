@@ -40,3 +40,45 @@ class DeliveryFactory() {
 Abstract Factory is a creational design pattern that lets you produce families of related objects without specifying their concrete classes.
   
 Абстрактная фабрика — это порождающий паттерн проектирования, который позволяет создавать семейства связанных объектов, не привязываясь к конкретным классам создаваемых объектов.
+
+```kotlin
+interface Chair {
+    fun getName(): String
+}
+
+class VictorianChair() : Chair {
+    override fun getName() = "victorian chair"
+}
+
+class ModernChair() : Chair {
+    override fun getName() = "modern chair"
+}
+
+interface Sofa {
+    fun getName(): String
+}
+
+class VictorianSofa() : Sofa {
+    override fun getName() = "victorian sofa"
+}
+
+class ModernSofa() : Sofa {
+    override fun getName() = "modern sofa"
+}
+
+interface AbstractFactory {
+    fun getChair(): Chair
+    fun getSofa(): Sofa
+}
+
+class VictorianFactory(): AbstractFactory {
+    override fun getChair(): Chair = VictorianChair()
+    override fun getSofa(): Sofa = VictorianSofa()
+}
+
+class ModernFactory(): AbstractFactory {
+    override fun getChair(): Chair = ModernChair()
+    override fun getSofa(): Sofa = ModernSofa()
+}
+
+```
