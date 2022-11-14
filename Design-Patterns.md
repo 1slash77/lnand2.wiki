@@ -86,3 +86,31 @@ class ModernFactory(): AbstractFactory {
 
 ## Iterator
 **Iterator** is a behavioral design pattern that lets you traverse elements of a collection without exposing its underlying representation (list, stack, tree, etc.).
+  
+
+```kotlin
+interface MyIterator<T> {
+    fun next(): T
+    fun hasNext(): Boolean
+}
+
+class MyCollection<T>() {
+    private val products = ArrayList<T>()
+
+    fun add(product: T) {
+        products.add(product)
+    }
+
+    fun iterator(): MyIterator<T> = ListIterator(this)
+
+    class ListIterator<T>(private val collection: MyCollection<T>) : MyIterator<T> {
+
+        private var index = 0
+
+        override fun next(): T = collection.products[index++]
+
+        override fun hasNext(): Boolean = index < collection.products.size
+    }
+}
+
+```
