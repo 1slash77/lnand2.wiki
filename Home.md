@@ -18,6 +18,7 @@
 [Android Architecture Components SAMPLES](https://github.com/android/architecture-components-samples)
 
 [Guide to background work](https://developer.android.com/guide/background/)
-
+  
+[Kotlin-Algorithms-and-Design-Patterns (github)](https://github.com/evitwilly/Kotlin-Algorithms-and-Design-Patterns)
 
 ![](https://developer.android.com/static/codelabs/android-room-with-a-view-kotlin/img/a70aca8d4b737712.png)
