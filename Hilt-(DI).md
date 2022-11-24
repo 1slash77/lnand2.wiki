@@ -39,6 +39,7 @@ dependencies {
   
   
 ### Hilt in your Application class
+To add a container **that is attached to the app's lifecycle**, we need to annotate the `Application` class with `@HiltAndroidApp`
 
 ```kotlin
 @HiltAndroidApp
@@ -47,9 +48,12 @@ class LogApplication : Application() {
 }
 
 ```
+**`@HiltAndroidApp`** triggers Hilt's code generation, including a base class for your application that can use dependency injection. The application container is the parent container for the app, which means that other containers can access the dependencies that it provides.
+
+
 
 ### Filed injection
-
+Annotating Android classes with **`@AndroidEntryPoint`** creates a dependencies container that follows the Android class lifecycle:
 ```kotlin
 @AndroidEntryPoint
 class LogsFragment : Fragment() {
