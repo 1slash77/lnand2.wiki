@@ -76,7 +76,8 @@ class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
 
 ```
 **`@Singleton`** scopes an instance of the class to the application container.
-  
+ 
+   
 ### Hilt modules
 A module tells Hilt how to provide instances of different types (when a constructor is not accessible/applicable)
   
