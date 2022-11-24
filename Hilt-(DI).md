@@ -67,10 +67,12 @@ class LogsFragment : Fragment() {
 ```
 
 ### Tell Hilt how to provide a dependency
-Add @Inject to a constructor of a class
+Add **`@Inject`** before a constructor of a class
 ```kotlin
+@Singleton
 class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
     ...
 }
 
 ```
+**`@Singleton`** scopes an instance of the class to the application container.
