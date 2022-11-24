@@ -65,6 +65,13 @@ class LogsFragment : Fragment() {
 }
 
 ```
+Also, an `Activity` that hosts this `Fragment` must be annotated too:
+
+```kotlin
+@AndroidEntryPoint
+class MainActivity : AppCompatActivity() { ... }
+
+```
 
 ### Tell Hilt how to provide a dependency
 Add **`@Inject`** before a constructor of a class
