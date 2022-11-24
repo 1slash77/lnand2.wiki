@@ -66,8 +66,8 @@ class LogsFragment : Fragment() {
 
 ```
 
-### How to annotate instance
-
+### Tell Hilt how to provide a dependency
+Add @Inject to a constructor of a class
 ```kotlin
 class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
     ...
