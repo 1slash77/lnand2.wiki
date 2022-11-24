@@ -13,6 +13,8 @@
 
 
 ## Useful Links
+[A Simple Framework For Mobile System Design Interviews (work in progress)](https://github.com/weeeBox/mobile-system-design)
+  
 [Guide to app architecture](https://developer.android.com/topic/architecture?authuser=1)
   
 [Android Architecture Components SAMPLES](https://github.com/android/architecture-components-samples)
