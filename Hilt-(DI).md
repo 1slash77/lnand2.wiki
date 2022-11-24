@@ -76,3 +76,35 @@ class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
 
 ```
 **`@Singleton`** scopes an instance of the class to the application container.
+  
+### Hilt modules
+A module tells Hilt how to provide instances of different types (when a constructor is not accessible/applicable)
+  
+**`@Module`** - a keyword to define a Hilt module.
+  
+**`@InstallIn`** tells Hilt the containers where the bindings are available by specifying a Hilt component.
+  
+**`@Provides`** tell Hilt this function provides an instance of ..returned type
+
+```kotlin
+@InstallIn(SingletonComponent::class)
+@Module
+object DatabaseModule {
+
+    @Provides
+    @Singleton
+    fun provideDatabase(@ApplicationContext appContext: Context): AppDatabase {
+        return Room.databaseBuilder(
+            appContext,
+            AppDatabase::class.java,
+            "logging.db"
+        ).build()
+    }
+
+    @Provides
+    fun provideLogDao(database: AppDatabase): LogDao {
+        return database.logDao()
+    }
+}
+
+```
