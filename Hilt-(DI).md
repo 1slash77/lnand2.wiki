@@ -122,6 +122,8 @@ object DatabaseModule {
 To tell Hilt what implementation to use for **an interface**, you can use the **`@Binds`** annotation on a function inside a Hilt module.
   
 `@InstallIn(ActivityComponent::class)` - install to Activity container.
+  
+`AppNavigatorImpl` - a class name of the interface implementation.
 
 ```kotlin
 @InstallIn(ActivityComponent::class)
@@ -132,4 +134,17 @@ abstract class NavigationModule {
     abstract fun bindNavigator(impl: AppNavigatorImpl): AppNavigator
 }
 ```
+  
+and add **`@Inject`** into an implementation class:
+  
+```kotlin
+
+class AppNavigatorImpl @Inject constructor(
+    private val activity: FragmentActivity
+) : AppNavigator {
+    ...
+}
+
+```
+
 
