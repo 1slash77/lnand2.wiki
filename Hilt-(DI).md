@@ -82,7 +82,7 @@ class LoggerLocalDataSource @Inject constructor(private val logDao: LogDao) {
 }
 
 ```
-**`@Singleton`** scopes an instance of the class to the application container.
+**`@Singleton`** scopes an instance of the class to the `application container`.
  
    
 ### Hilt modules
