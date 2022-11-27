@@ -53,7 +53,9 @@ class LogApplication : Application() {
 
 
 ### Filed injection
-Annotating Android classes with **`@AndroidEntryPoint`** creates a dependencies container that follows the Android class lifecycle:
+Marks an Android component class to be setup for injection with the standard Hilt Dagger Android components.
+  
+Annotating Android component class with **`@AndroidEntryPoint`** creates a dependencies container that follows the Android class lifecycle:
 ```kotlin
 @AndroidEntryPoint
 class LogsFragment : Fragment() {
