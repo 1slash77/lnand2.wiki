@@ -195,4 +195,31 @@ class LogsFragment : Fragment() {
 }
 
 ```
+  
+### Inject dependencies in classes not supported by Hilt
+**`@EntryPoint`** - is the boundary place where you can get Hilt-provided objects from code that cannot use Hilt to inject its dependencies. It is the point where code first enters into containers managed by Hilt.
+  
+- Add an interface with **`@EntryPoint`** annotation;
+- Add a function that uses Hilt Entry Point interface;
+
+```kotlin
+class LogsContentProvider: ContentProvider() {
+
+    @InstallIn(SingletonComponent::class)
+    @EntryPoint
+    interface LogsContentProviderEntryPoint {
+        fun logDao(): LogDao
+    }
+
+    private fun getLogDao(appContext: Context): LogDao {
+        val hiltEntryPoint = EntryPointAccessors.fromApplication(
+            appContext,
+            LogsContentProviderEntryPoint::class.java
+        )
+        return hiltEntryPoint.logDao()
+    }
+
+// getLogDao() can be used within this class.
+
+```
 
