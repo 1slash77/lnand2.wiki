@@ -146,5 +146,53 @@ class AppNavigatorImpl @Inject constructor(
 }
 
 ```
+  
+  
+### Two implementations for the same interface
+We should use qualifiers:
 
+```kotlin
+@Qualifier
+annotation class InMemoryLogger
+
+@Qualifier
+annotation class DatabaseLogger
+
+``` 
+and mark each implementation by a particular qualifier:
+
+```kotlin
+@InstallIn(SingletonComponent::class)
+@Module
+abstract class LoggingDatabaseModule {
+
+    @DatabaseLogger
+    @Singleton
+    @Binds
+    abstract fun bindDatabaseLogger(impl: LoggerLocalDataSource): LoggerDataSource
+}
+
+@InstallIn(ActivityComponent::class)
+@Module
+abstract class LoggingInMemoryModule {
+
+    @InMemoryLogger
+    @ActivityScoped
+    @Binds
+    abstract fun bindInMemoryLogger(impl: LoggerInMemoryDataSource): LoggerDataSource
+}
+
+```
+and when injecting we should set which implementation use:
+
+```kotlin
+@AndroidEntryPoint
+class LogsFragment : Fragment() {
+
+    @InMemoryLogger
+    @Inject lateinit var logger: LoggerDataSource
+    ...
+}
+
+```
 
