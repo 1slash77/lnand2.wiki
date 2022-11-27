@@ -6,6 +6,27 @@
   
 [Component hierarchy](https://developer.android.com/training/dependency-injection/hilt-android#component-hierarchy)
   
+@HiltAndroidApp - annotation for marking the Application class where the Dagger components should be generated.
+  
+@AndroidEntryPoint - marks an Android component class to be setup for injection with the standard Hilt Dagger Android components.
+  
+@Inject - identifies injectable constructors, methods, and fields.
+  
+@Module - annotates a Hilt module for non-constructor dependencies.
+  
+@InstallIn(SingletonComponent::class) - which container the annotated class should be add in.
+
+@Singleton - identifies a type that the injector only instantiates once.
+  
+@Provides - annotates methods of a module to create a provider method binding.
+  
+@Binds - annotates abstract methods of a @Module that delegate bindings.
+  
+@Qualifier - annotates a new qualifier (to have two implementations of interface)
+  
+@EntryPoint - annotation for marking an interface as an entry point into a generated component.
+
+
   
 <details>
 <summary>Dependencies {...}</summary>
