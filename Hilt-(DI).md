@@ -1,9 +1,6 @@
-[Lesson](https://developer.android.com/codelabs/android-hilt?hl=en#2)
-  
-[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android)
-  
-[Component scopes](https://developer.android.com/training/dependency-injection/hilt-android#component-scopes)
-  
+[Lesson](https://developer.android.com/codelabs/android-hilt?hl=en#2),   
+[Dependency injection with Hilt](https://developer.android.com/training/dependency-injection/hilt-android), 
+[Component scopes](https://developer.android.com/training/dependency-injection/hilt-android#component-scopes), 
 [Component hierarchy](https://developer.android.com/training/dependency-injection/hilt-android#component-hierarchy)
   
 @HiltAndroidApp - annotation for marking the Application class where the Dagger components should be generated.
