@@ -1,8 +1,24 @@
 ### Types
 Kotlin
+  
 Primitives classes instead of primitives types.
+  
 Byte - 1 byte;
+  
 Short - 2 bytes;
+  
+Int - 4 bytes;
+  
+Long - 8 bytes
+
+Double - 8 bytes;
+
+Float - 4 bytes;
+
+Char - 2 bytes;
+
+
+
 
 
 
