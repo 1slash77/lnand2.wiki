@@ -1,34 +1,16 @@
-### Types
-Kotlin
-
-|Type|Java|Kotlin|JVM|
-|-|-|-|-|
-
+### Primitive Data Types
+**Java** has primitive data types (byte, int, char, double, ...) and Wrapper Classes (Byte, Integer, Character, Double, ...).
   
-Primitives classes instead of primitives types.
+**Kotlin** has only Primitives Classes stored on JVM as data primitives (byte, int, char, double, ...).
   
-Byte - 1 byte;
+ - A nullable number reference such as `Int?` is boxed in Java classes `Integer`, `Double`, ...
   
-Short - 2 bytes;
-  
-Int - 4 bytes;
-  
-Long - 8 bytes
+ - Nullable references to the same number can refer to different objects (due to JVM optimization).
 
-Double - 8 bytes;
-
-Float - 4 bytes;
-
-Char - 2 bytes;
-
-
-
-
-
-
-
+<br> 
+   
 ### Visibility Modifiers
-
+  
 |Modifier| Java | Kotlin |
 |-|-|-|
 |public|anywhere<br>.|anywhere <br>_(can be omitted)_|
@@ -37,13 +19,4 @@ Char - 2 bytes;
 |package private<br>_omitted_|a package|n/a|
 |internal|n/a|inside a module|
 
-  
-
-### Java
-|Modifier|Class|Package|Subclass|World|
-|-|-|-|-|-|
-|public|Y|Y|Y|Y|
-|protected|Y|Y|Y||
-|no modifier|Y|Y|||
-|private|Y||||
 
