@@ -1,5 +1,9 @@
 ### Types
 Kotlin
+
+|Type|Java|Kotlin|JVM|
+|-|-|-|-|
+
   
 Primitives classes instead of primitives types.
   
