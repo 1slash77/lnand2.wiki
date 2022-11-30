@@ -14,7 +14,7 @@
 |10|Кастомные вьюхи в Android. Нужно учить жизненный цикл, основные методы по отрисовке.|Android||
 |11|Типы ссылок в Java/Kotlin. Нет опыта работы с ними, а надо бы :)|Kotlin||
 |12|Как работает связка Handler - Looper - MessageQueue? Для каких целей применяется.|Android||
-|13|Работа с примитивами и обертками. Как происходит конвертация между int и Integer и другими аналогами.|Kotlin||
+|13|Работа с примитивами и обертками. Как происходит конвертация между int и Integer и другими аналогами.|Kotlin|[Primitive Data Types](https://github.com/1slash77/lnand2/wiki/Basics-(Kotlin-vs-Java)#primitive-data-types)|
 |14|Повторить модификаторы доступа в Java и Kotlin. Чем отличается internal от package-private?|Kotlin|[Kotlin vs Java](https://github.com/1slash77/lnand2/wiki/Visibility-Modifiers#kotlin-vs-java)|
 |15|Способы синхронизации потоков и атомарный доступ до переменных в многопоточном окружении.|Kotlin||
 |16|Паттерны проектирования повторить. Абстрактная фабрика, Итератор. Чем отличается Абстрактная Фабрика от Фабричного Метода.|Design|[Factory Method](https://github.com/1slash77/lnand2/wiki/Design-Patterns#factory-method)<br>[Abstract Factory](https://github.com/1slash77/lnand2/wiki/Design-Patterns#abstract-factory)<br>[Iterator](https://github.com/1slash77/lnand2/wiki/Design-Patterns#iterator)|
