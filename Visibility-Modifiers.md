@@ -4,7 +4,7 @@ sss
 |Modifier|Class|Package|Subclass|World|
 |-|-|-|-|-|
 |public|Y|Y|Y|Y|
-|protected|Y|Y|Y|N|
-|no modifier|Y|Y|N|N|
-|private|Y|N|N|N|
+|protected|Y|Y|Y||
+|no modifier|Y|Y|||
+|private|Y||||
 
