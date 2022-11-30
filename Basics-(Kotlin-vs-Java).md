@@ -1,4 +1,13 @@
-### Kotlin vs Java
+### Types
+Kotlin
+Primitives classes instead of primitives types.
+Byte - 1 byte;
+Short - 2 bytes;
+
+
+
+
+### Visibility Modifiers
 
 |Modifier| Java | Kotlin |
 |-|-|-|
