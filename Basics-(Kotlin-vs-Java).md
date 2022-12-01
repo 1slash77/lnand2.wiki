@@ -1,7 +1,11 @@
 ### Primitive Data Types
 **Java** has primitive data types (byte, int, char, double, ...) and Wrapper Classes (Byte, Integer, Character, Double, ...).
   
-**Kotlin** has only Primitives Classes stored on JVM as data primitives (byte, int, char, double, ...).
+**Kotlin** has Classes extended from Number which are stored on JVM as data primitives (byte, int, char, double, ...).
+  
+ - `IntArray` in Kotlin is `int[]` in Java
+  
+ - `Array<Int>` in Kotlin is `Integer[]` in Java
   
  - A nullable number reference such as `Int?` is boxed in Java classes `Integer`, `Double`, ...
   
