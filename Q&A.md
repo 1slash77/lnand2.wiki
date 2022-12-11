@@ -19,4 +19,7 @@
 |15|Способы синхронизации потоков и атомарный доступ до переменных в многопоточном окружении.|Kotlin||
 |16|Паттерны проектирования повторить. Абстрактная фабрика, Итератор. Чем отличается Абстрактная Фабрика от Фабричного Метода.|Design|[Factory Method](https://github.com/1slash77/lnand2/wiki/Design-Patterns#factory-method)<br>[Abstract Factory](https://github.com/1slash77/lnand2/wiki/Design-Patterns#abstract-factory)<br>[Iterator](https://github.com/1slash77/lnand2/wiki/Design-Patterns#iterator)|
 |17|Прочитать про SOLID, KISS, DRY и другие принципы разработки.|Design||
-|18||||
+|19|Как сравниваются объекты|Java/Kotlin|[.equals() & .hashCode() & HashMap](https://github.com/1slash77/lnand2/wiki/.equals()-&-.hashCode()-&-HashMap)|
+|20||||
+|21||||
+|22||||
