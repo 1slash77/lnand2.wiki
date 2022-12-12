@@ -40,10 +40,10 @@
   
 |Modifier| Java | Kotlin |
 |-|-|-|
-|public|anywhere|anywhere _(can be omitted)_|
-|private|inside a class (_visible in outer class_)|inside a class (_**not** visible in outer class_)<br> inside a file|
-|protected|inside a sub class (_visible in outer class_) <br>inside a package|inside a sub class (_**not** visible in outer class_)|
 |_omitted_|inside a package (_package private_)|public|
+|public|anywhere|anywhere _(can be omitted)_|
+|protected|inside a sub class (_visible in outer class_) <br>inside a package|inside a sub class (_**not** visible in outer class_)|
+|private|inside a class (_visible in outer class_)|inside a class (_**not** visible in outer class_)<br> inside a file|
 |internal|n/a|inside a module|
 
 
