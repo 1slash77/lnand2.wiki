@@ -34,7 +34,7 @@
 
 <br> 
    
-### Visibility Modifiers
+# Visibility Modifiers
   
 |Modifier| Java | Kotlin |
 |-|-|-|
