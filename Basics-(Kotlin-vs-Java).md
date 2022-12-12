@@ -1,4 +1,4 @@
-### Primitive Data Types
+# Primitive Data Types
 **Java** has primitive data types (byte, int, char, double, ...) and Wrapper Classes (Byte, Integer, Character, Double, ...).
   
 **Kotlin** has Classes extended from Number which are stored on JVM as data primitives (byte, int, char, double, ...).
