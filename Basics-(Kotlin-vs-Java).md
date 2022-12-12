@@ -40,9 +40,9 @@
   
 |Modifier| Java | Kotlin |
 |-|-|-|
-|public|anywhere<br>.|anywhere <br>_(can be omitted)_|
-|private|inside a class<br>-<br>_visible in outer class_|inside a class <br> inside a file<br>_**not** visible in outer class_|
-|protected|sub classes <br>a package|sub classes<br>-|
+|public|anywhere|anywhere _(can be omitted)_|
+|private|inside a class (_visible in outer class_)|inside a class (_**not** visible in outer class_)<br> inside a file|
+|protected|inside a sub class (_visible in outer class_) <br>inside a package|inside a sub class (_**not** visible in outer class_)|
 |package private|a package<br>_when omitted_|n/a|
 |internal|n/a|inside a module|
 
