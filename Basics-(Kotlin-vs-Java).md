@@ -36,6 +36,8 @@
    
 # Visibility Modifiers
   
+[Spec.](https://kotlinlang.org/docs/visibility-modifiers.html)
+  
 |Modifier| Java | Kotlin |
 |-|-|-|
 |public|anywhere<br>.|anywhere <br>_(can be omitted)_|
