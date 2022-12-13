@@ -114,6 +114,49 @@ public class Outer {
         // outter.nmethod();
     }
 }
+  
+  
+  
+// Получить имя анонимного класса
+public class Outer1 {
+    
+    public static void main(String[] args) {
+         Runnable anonym = () -> {
+            };
+         
+            String str = anonym.getClass().toString();
+            System.out.println(str); 
+    }
+	  /*  раскомментировать если не поддерживается лямбда
+            public static void main(String[] args) 
+            {
+              Runnable anonym = new Runnable() {
+               public void run() {
+                                }
+                };
+              */
+}
+  
+  
+  
+// Вызов метода анонимного класса
+public class Outer2 {
+    Outer2(){}
+    
+    public static void main(String[] args) {
+       Runnable outerPlusMethod;
+        
+        outerPlusMethod = () -> {
+            System.out.println("Hello from anonymous");
+       };
+        
+     outerPlusMethod.run(); // вызов добавленного нами метода локального анонимного класса
+        
+    }
+    
+}
+
+
 ```
 
 </details>
