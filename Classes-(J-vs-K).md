@@ -1,0 +1,72 @@
+## Java
+- static property
+- static class is only a nested class
+
+<details>
+<summary>Java examples{...}</summary>
+
+```java
+class Outer {
+    int aOuter = 1;
+    static int aOuterStatic = 2;
+
+    Inner1 inner1 = new Inner1(1003); // An instance of Inner1 class inside an Outer class
+
+    void foo() {
+        Inner1.aInner1Static = 44; // Access a static field from an inner class
+        StaticInner.aStaticInnerStatic = 66; // Access a static field from an inner static class
+    }
+
+    class Inner1 {
+        int aInner1 = 3;
+        static int aInner1Static = 4;
+
+        Inner1() {
+            aInner1 = 3;
+        }
+
+        Inner1(int value) {
+            aInner1 = value;
+        }
+
+        void foo(int value) {
+            aOuter = value; // Access outer field
+            aOuterStatic = 22; // Access outer static field
+            StaticInner.aStaticInnerStatic = 55; // Access static field from other inner class
+        }
+    }
+
+    static class StaticInner {
+        int aStaticInner = 5;
+        static int aStaticInnerStatic = 6;
+
+        void foo() {
+            //aOuter = 11; //ERROR. Can't access non-static field from a static class
+            aOuterStatic = 22;
+            StaticInner.aStaticInnerStatic = 55;
+        }
+    }
+}
+
+public class StaticClassSample {
+    public static void main() {
+        Outer.aOuterStatic = 222;
+        Outer.StaticInner.aStaticInnerStatic = 555;
+        Outer.Inner1.aInner1Static = 444;
+
+        //Outer.Inner1 oi = new Outer.Inner1(); // ERROR. Can't create an instance ('classes.p1.Outer' is not an enclosing class)
+
+        Outer o1 = new Outer(); // An instance of Outer class with an Inner1 instance inside
+        Outer.Inner1 oi1 = o1.new Inner1(3333); // Another instance of Inner1 linked to the Outer instance
+        o1.inner1.foo(1000); // Change a field in an instance of Outer class
+        oi1.foo(1001); // Change a field in the same instance of Outer class
+
+
+        Outer.StaticInner osi = new Outer.StaticInner(); // Can create an instance of an inner static class
+        //Outer.StaticInner osi1 = o1.new StaticInner(); // ERROR. Can't create
+    }
+}
+
+
+```
+</details>
