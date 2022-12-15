@@ -198,3 +198,30 @@ public class Outer2 {
 - a **nested** class can NOT access an outer class's fields;
 - an **inner** class can access an outer class's fields;
 - a **companion object** instead of a static class (Java)
+  
+```kotlin
+class Outer {
+    var vOuter = 1
+    val nested = Nested()
+
+    fun foo1() {
+
+    }
+
+    class Nested(var vNested:Int = 2) {
+        fun fun1() {
+            Outer.vCO = 4; // Can access a companion object
+            //this@Outer.vOuter = 11 // ERROR. Can't access Outer class's fields
+        }
+    }
+
+    inner class Inner {
+        var vInner = vOuter // Can access Outer properties
+    }
+
+    companion object CO {
+        var vCO = 3
+    }
+}
+
+```
