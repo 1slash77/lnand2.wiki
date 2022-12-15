@@ -4,7 +4,32 @@ Java has 4 types of nested classes:
 - an **inner** class;
 - a **local** class;
 - an **anonymous** class;
-  
+
+```java
+class Outer {
+// A static nested class
+    static class ClassStaticNested {
+        static void fun1(ClassInner2 ci2) {
+        }
+    }
+
+// An inner class
+    class ClassInner {
+        void foo() {
+//A local class
+            class ClassLocal {
+            }
+            ClassLocal link = new ClassLocal();
+
+// An anonymous class that overrides "method()" from a base class (ClassInner2)
+            ClassStaticNested.fun1(new ClassInner2() {
+                int method() {
+                    return 0;
+                }
+            });
+        }
+    }
+```  
   
 
 <details>
