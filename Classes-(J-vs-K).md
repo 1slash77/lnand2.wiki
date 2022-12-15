@@ -1,6 +1,11 @@
 ## Java
-- static property
-- static class is only a nested class
+Java has 4 types of nested classes:
+- a **static nested** class;
+- an **inner** class;
+- a **local** class;
+- an **anonymous** class;
+  
+  
 
 <details>
 <summary>Java nested classes (static and nostatic){...}</summary>
