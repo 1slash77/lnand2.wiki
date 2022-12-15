@@ -190,3 +190,11 @@ public class Outer2 {
 ```
 
 </details>
+  
+<br>
+  
+## Kotlin
+  
+- a **nested** class can NOT access an outer class's fields;
+- an **inner** class can access an outer class's fields;
+- a **companion object** instead of a static class (Java)
