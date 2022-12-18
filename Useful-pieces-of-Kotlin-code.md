@@ -20,3 +20,10 @@ with(a) {
 }
 
 ```
+
+## Formating
+
+```kotlin
+val formattedTip = NumberFormat.getCurrencyInstance().format(tip)
+
+```
