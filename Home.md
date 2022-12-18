@@ -1,6 +1,8 @@
 [Q&A](https://github.com/1slash77/lnand2/wiki/Q&A)
   
 [Design Patterns](https://github.com/1slash77/lnand2/wiki/Design-Patterns)
+  
+[GitHub Wiki TOC generator](https://ecotrust-canada.github.io/markdown-toc/)
 
 ***
 ### To learn
