@@ -15,3 +15,18 @@ class MainActivity : AppCompatActivity() {
 
 ```
 [activity_main.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/a7d7779603b375126e2906863c18301401479492/u1_KotlinBasics/DiceRoller/app/src/main/res/layout/activity_main.xml)
+  
+### Snackbar
+
+```kotlin
+    private fun showSnackbar(): Boolean {
+        val squeezeText = getString(R.string.squeeze_count, squeezeCount)
+        Snackbar.make(
+            findViewById(R.id.constraint_Layout),
+            squeezeText,
+            Snackbar.LENGTH_SHORT
+        ).show()
+        return true
+    }
+
+```
