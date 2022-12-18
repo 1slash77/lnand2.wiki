@@ -1,5 +1,7 @@
 [Q&A](https://github.com/1slash77/lnand2/wiki/Q&A)
   
+[Useful pieces of Kotlin code](https://github.com/1slash77/lnand2/wiki/Useful-pieces-of-Kotlin-code)
+  
 [Design Patterns](https://github.com/1slash77/lnand2/wiki/Design-Patterns)
   
 [GitHub Wiki TOC generator](https://ecotrust-canada.github.io/markdown-toc/)
