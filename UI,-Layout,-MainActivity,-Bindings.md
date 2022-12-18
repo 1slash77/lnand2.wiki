@@ -1,3 +1,10 @@
+- [Basic](#basic)
+  * [Samples:](#samples-)
+    + [Snackbar](#snackbar)
+    + [Some UI components in a layout file](#some-ui-components-in-a-layout-file)
+- [ViewBinding](#viewbinding)
+    + [Activity](#activity)
+    + [Fragment](#fragment)
 
 # Basic
 [MainActivity.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/a7d7779603b375126e2906863c18301401479492/u1_KotlinBasics/DiceRoller/app/src/main/java/com/pkon/diceroller/MainActivity.kt)
