@@ -58,7 +58,15 @@ do {
 
 ```
 
+### vararg
 
+```kotlin
+fun foo(vararg val toppings: String) {
+    val s = toppings.joinToString()
+
+}
+
+```
 
 
 ## Formating
