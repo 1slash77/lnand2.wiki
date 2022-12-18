@@ -3,6 +3,7 @@
 - [While, for, loop, foreach, n in names](#while--for--loop--foreach--n-in-names)
 - [vararg](#vararg)
 - [Formating](#formating)
+***
   
 
 ### Convert Int to binary string
