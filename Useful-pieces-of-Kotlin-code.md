@@ -1,5 +1,5 @@
 
-### Print Int to binary string
+### Convert Int to binary string
 ```kotlin
 fun Int.to32bitString(): String =
     this.toUInt().toString(radix=2).padStart(Int.SIZE_BITS, '0')
@@ -20,6 +20,38 @@ with(a) {
 }
 
 ```
+  
+### While, for, loop, foreach, n in names
+
+```kotlin
+val names = listOf("Jessica", "Henry", "Alicia", "Jose")
+for (name in names) {
+    println("$name - Number of characters: ${name.length}")
+}
+
+for (item: Int in ints) {...}
+
+for (i in 1..3) {
+    println(i)
+}
+
+for (i in 6 downTo 0 step 2) {
+    println(i)
+}
+
+for (i in array.indices) {
+    println(array[i])
+}
+
+for ((index, value) in array.withIndex()) {
+    println("the element at $index is $value")
+}
+
+
+```
+
+
+
 
 ## Formating
 
