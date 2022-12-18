@@ -1,3 +1,9 @@
+- [Convert Int to binary string](#convert-int-to-binary-string)
+- [with()](#with--)
+- [While, for, loop, foreach, n in names](#while--for--loop--foreach--n-in-names)
+- [vararg](#vararg)
+- [Formating](#formating)
+  
 
 ### Convert Int to binary string
 ```kotlin
@@ -69,7 +75,7 @@ fun foo(vararg val toppings: String) {
 ```
 
 
-## Formating
+### Formating
 
 ```kotlin
 val formattedTip = NumberFormat.getCurrencyInstance().format(tip)
