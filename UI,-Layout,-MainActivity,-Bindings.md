@@ -16,6 +16,17 @@ class MainActivity : AppCompatActivity() {
 ```
 [activity_main.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/a7d7779603b375126e2906863c18301401479492/u1_KotlinBasics/DiceRoller/app/src/main/res/layout/activity_main.xml)
   
+  
+Samples:
+
+```kotlin
+lemonImage = findViewById(R.id.image_lemon_state)
+lemonImage!!.setOnClickListener {...}
+lemonImage!!.setOnLongClickListener {...}
+lemonImage!!.setImageResource(imageId)
+
+```
+
 ### Snackbar
 
 ```kotlin
