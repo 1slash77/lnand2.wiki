@@ -2,6 +2,7 @@
   * [Samples:](#samples-)
     + [Snackbar](#snackbar)
     + [Some UI components in a layout file](#some-ui-components-in-a-layout-file)
+    + [`<string>` parameters](#string-parameters)
 - [ViewBinding](#viewbinding)
     + [Activity](#activity)
     + [Fragment](#fragment)
@@ -83,6 +84,17 @@ lemonImage!!.setImageResource(imageId)
     </RadioGroup>
 
 ```
+  
+### `<string>` parameters
+```xml
+<string name="tip_amount">Tip Amount: %s</string>
+```
+
+```kotlin
+tipResultView.text = getString(R.string.tip_amount, formattedTip)
+
+```
+
   
 # ViewBinding
 
