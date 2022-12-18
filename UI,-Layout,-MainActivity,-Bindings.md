@@ -76,3 +76,16 @@ lemonImage!!.setImageResource(imageId)
     </RadioGroup>
 
 ```
+  
+# ViewBinding
+
+```gradle
+android {
+...
+    buildFeatures {
+        viewBinding = true
+    }
+...
+}
+
+```
