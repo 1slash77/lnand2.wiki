@@ -131,3 +131,14 @@ class MainActivity : AppCompatActivity() {
 ### Fragment
 TBD??????????????
 
+# App theme, app icon, polished user experience
+[Change the app color theme](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-theme)
+  
+[Change the app icon](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-icon)
+  
+[Create a more polished user experience](https://developer.android.com/codelabs/basic-android-kotlin-training-polished-user-experience#0)
+
+
+
+
+
