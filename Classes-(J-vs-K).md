@@ -225,3 +225,26 @@ class Outer {
 }
 
 ```
+
+## Data class
+It is not unusual to create classes whose main purpose is to hold data. In such classes, some standard functionality and some utility functions are often mechanically derivable from the data. In Kotlin, these are called data classes and are marked with data:
+
+`data class User(val name: String, val age: Int)`
+
+The compiler automatically derives the following members from all properties declared in the primary constructor:
+  
+- `equals()`/`hashCode()` pair
+
+- `toString()` of the form "User(name=John, age=42)"
+  
+- [`componentN()` functions](https://kotlinlang.org/docs/destructuring-declarations.html) corresponding to the properties in their order of declaration.
+  
+- `copy()` function (see below).
+
+To ensure consistency and meaningful behavior of the generated code, data classes have to fulfill the following requirements:
+
+- The primary constructor needs to have at least one parameter.
+
+- All primary constructor parameters need to be marked as val or var.
+
+- Data classes cannot be abstract, open, sealed, or inner.
