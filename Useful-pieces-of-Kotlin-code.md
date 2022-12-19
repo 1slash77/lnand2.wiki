@@ -93,3 +93,26 @@ data class Affirmation(
 // These annotations will help to avoid accidentally swap parameters, because both params are Int 
 
 ```
+
+### LayoutInflater
+
+```kotlin
+//Sample #1
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityMainBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+    }
+}
+
+// Sample #2
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ItemViewHolder {
+        val view: View = LayoutInflater.from(parent.context).inflate(R.layout.list_item, parent, false)
+        return ItemViewHolder(view)
+    }
+```
