@@ -141,8 +141,31 @@ TBD??????????????
 # RecycleView for a scrollable list
 
 [[images/recycle_view1.png]]
+  
+**Design** view, drag a RecyclerView into the layout.
+
+```xml
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        app:layoutManager="LinearLayoutManager" /> // Also, you can change layoutManager from an activity/fragment
+
+```
+  
+Create a layout for items, **File > New > Layout Resource File**
+[[images/recycle_view2.png]]
 
 
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_title"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" />
+
+```
 
 
 
