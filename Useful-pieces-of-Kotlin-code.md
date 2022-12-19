@@ -82,3 +82,14 @@ fun foo(vararg val toppings: String) {
 val formattedTip = NumberFormat.getCurrencyInstance().format(tip)
 
 ```
+
+### Annotations
+
+```kotlin
+data class Affirmation(
+   @StringRes val stringResourceId: Int,
+   @DrawableRes val imageResourceId: Int
+)
+// These annotations will help to accidentally swap parameters, because both params are Int 
+
+```
