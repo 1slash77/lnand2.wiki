@@ -140,7 +140,8 @@ TBD??????????????
   
 # RecycleView for a scrollable list
   
+[[/images/path/to/image.ext|ALT TEXT]]
 
-
+[[/images/path/to/recycle_view1.png|ALT TEXT]]
 
 
