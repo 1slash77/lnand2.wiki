@@ -1,4 +1,4 @@
-## Java
+# Java
 Java has 4 types of nested classes:
 - a **static nested** class;
 - an **inner** class;
@@ -193,8 +193,8 @@ public class Outer2 {
   
 <br>
   
-## Kotlin
-  
+# Kotlin
+## Nested, inner classes, companion object  
 - a **nested** class can NOT access an outer class's fields;
 - an **inner** class can access an outer class's fields;
 - a **companion object** instead of a static class (Java)
