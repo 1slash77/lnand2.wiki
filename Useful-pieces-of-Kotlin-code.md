@@ -90,6 +90,6 @@ data class Affirmation(
    @StringRes val stringResourceId: Int,
    @DrawableRes val imageResourceId: Int
 )
-// These annotations will help to accidentally swap parameters, because both params are Int 
+// These annotations will help to avoid accidentally swap parameters, because both params are Int 
 
 ```
