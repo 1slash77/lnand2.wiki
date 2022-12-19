@@ -139,8 +139,11 @@ TBD??????????????
 [Create a more polished user experience](https://developer.android.com/codelabs/basic-android-kotlin-training-polished-user-experience#0)
   
 # RecycleView for a scrollable list
-  
-[[/images/path/to/recycle_view1.png|ALT TEXT]]
+
+[[images/recycle_view1.png]]
+
+
+
 
 
 
