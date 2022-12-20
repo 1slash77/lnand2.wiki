@@ -2,10 +2,12 @@
   * [Samples:](#samples-)
     + [Snackbar](#snackbar)
     + [Some UI components in a layout file](#some-ui-components-in-a-layout-file)
-    + [`<string>` parameters](#string-parameters)
+    + [`<string>` parameters](#--string---parameters)
 - [ViewBinding](#viewbinding)
     + [Activity](#activity)
     + [Fragment](#fragment)
+- [App theme, app icon, polished user experience](#app-theme--app-icon--polished-user-experience)
+- [RecycleView for a scrollable list](#recycleview-for-a-scrollable-list)
 
 # Basic
 [MainActivity.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/a7d7779603b375126e2906863c18301401479492/u1_KotlinBasics/DiceRoller/app/src/main/java/com/pkon/diceroller/MainActivity.kt)
