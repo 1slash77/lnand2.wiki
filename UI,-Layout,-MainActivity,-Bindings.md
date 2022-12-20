@@ -142,11 +142,11 @@ TBD??????????????
 Steps:
  - Add recycle view component into layout, [example](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/res/layout/activity_main.xml#L10)
  - Create a layout for a list item, [list_item.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/res/layout/list_item.xml#L8)
-[[images/recycle_view1.png]]
 - Create a new data class for an item, [Affirmation.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/main/u2_Layouts/MyAffirmations/app/src/main/java/com/example/myaffirmations/data/Affirmation.kt)
 - Create an adapter, [AffirmationsAdapter.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/java/com/example/myaffirmations/adapter/AffirmationsAdapter.kt#L12)
 - Init recycle view, [MainActivity.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/java/com/example/myaffirmations/MainActivity.kt#L19)
   
+[[images/recycle_view1.png]]
 **Design** view, drag a RecyclerView into the layout.
 
 ```xml
