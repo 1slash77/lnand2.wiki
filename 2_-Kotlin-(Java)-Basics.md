@@ -1,7 +1,7 @@
 - [Basics](#basics)
   * [Primitive Data Types](#primitive-data-types)
   * [Visibility Modifiers](#visibility-modifiers)
-  * [_equals() & _hashCode()](#-equals------hashcode--)
+  * [_equals() , _hashCode()](#-equals------hashcode--)
     + [_equals()](#-equals--)
     + [_hashCode()](#-hashcode--)
     + [Implementation for a custom class](#implementation-for-a-custom-class)
