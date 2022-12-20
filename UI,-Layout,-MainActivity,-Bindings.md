@@ -37,22 +37,9 @@ lemonImage!!.setImageResource(imageId)
 
 ```
 
-### Snackbar
-
-```kotlin
-    private fun showSnackbar(): Boolean {
-        val squeezeText = getString(R.string.squeeze_count, squeezeCount)
-        Snackbar.make(
-            findViewById(R.id.constraint_Layout),
-            squeezeText,
-            Snackbar.LENGTH_SHORT
-        ).show()
-        return true
-    }
-
-```
-
-### Some UI components in a layout file
+<details>
+<summary>Some UI components in a layout file {...}</summary>
+Some UI components in a layout file
 
 ```xml
     <EditText
@@ -88,6 +75,8 @@ lemonImage!!.setImageResource(imageId)
 
 ```
   
+</details>
+
 ### `<string>` parameters
 ```xml
 <string name="tip_amount">Tip Amount: %s</string>
@@ -134,14 +123,23 @@ class MainActivity : AppCompatActivity() {
 ### Fragment
 TBD??????????????
 
-# App theme, app icon, polished user experience
-[Change the app color theme](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-theme)
-  
-[Change the app icon](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-icon)
-  
-[Create a more polished user experience](https://developer.android.com/codelabs/basic-android-kotlin-training-polished-user-experience#0)
-  
-# RecycleView for a scrollable list
+# UI components
+## Snackbar
+
+```kotlin
+    private fun showSnackbar(): Boolean {
+        val squeezeText = getString(R.string.squeeze_count, squeezeCount)
+        Snackbar.make(
+            findViewById(R.id.constraint_Layout),
+            squeezeText,
+            Snackbar.LENGTH_SHORT
+        ).show()
+        return true
+    }
+
+```
+
+## RecycleView for a scrollable list
 Steps:
  - Add recycle view component into layout, [example](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/res/layout/activity_main.xml#L10)
  - Create a layout for a list item, [list_item.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/res/layout/list_item.xml#L8)
@@ -155,6 +153,15 @@ Info:
 [Training](https://developer.android.com/codelabs/basic-android-kotlin-training-recyclerview-scrollable-list?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fandroid-basics-kotlin-unit-2-pathway-3%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fbasic-android-kotlin-training-recyclerview-scrollable-list#1)
 ,
 [Vertical and Horizontal layouts for item_list.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/tree/main/u2_Layouts/Dogglers/app/src/main/res/layout)
+
+# App theme, app icon, polished user experience
+[Change the app color theme](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-theme)
+  
+[Change the app icon](https://developer.android.com/codelabs/basic-android-kotlin-training-change-app-icon)
+  
+[Create a more polished user experience](https://developer.android.com/codelabs/basic-android-kotlin-training-polished-user-experience#0)
+  
+
 
 
 
