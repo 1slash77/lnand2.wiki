@@ -146,60 +146,10 @@ Steps:
 - Create an adapter, [AffirmationsAdapter.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/java/com/example/myaffirmations/adapter/AffirmationsAdapter.kt#L12)
 - Init recycle view, [MainActivity.kt](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/java/com/example/myaffirmations/MainActivity.kt#L19)
   
+Info:  
 [[images/recycle_view1.png]]
-**Design** view, drag a RecyclerView into the layout.
-
-```xml
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recycler_view"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:scrollbars="vertical"
-        app:layoutManager="LinearLayoutManager" /> // Also, you can change layoutManager from an activity/fragment
-
-```
-  <br>
-Create a layout for items, **File > New > Layout Resource File**
-[[images/recycle_view2.png]]
   
-`list_item.xml`
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-
-<!--
-You can use MateriaCardView as a wrapper for a layout
-Move "http://schemas.android.com/apk/res/android" from LinearLayout to top level
--->
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_margin="8dp">
-
-<LinearLayout
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="16dp"
-    >
-
-    <ImageView
-        android:id="@+id/image_item"
-        android:layout_width="match_parent"
-        android:layout_height="194dp"
-        android:importantForAccessibility="no"
-        android:scaleType="centerCrop" />
-
-    <TextView
-        android:id="@+id/item_title"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textAppearance="?attr/textAppearanceHeadline6"
-        />
-</LinearLayout>
-</com.google.android.material.card.MaterialCardView>
-
-```
+[Training](https://developer.android.com/codelabs/basic-android-kotlin-training-recyclerview-scrollable-list?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fandroid-basics-kotlin-unit-2-pathway-3%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fbasic-android-kotlin-training-recyclerview-scrollable-list#1)
 
 
 
