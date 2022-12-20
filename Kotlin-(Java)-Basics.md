@@ -150,9 +150,13 @@ where Objects.hashCode() is
 # Misc
 ### HashMap
 Initial capacity: 2^4 (16)
+  
 payload: 0.75
+  
 threshold: 12
+  
 next capacity: 2^5 (32)
+  
 
 A tab index for a key's hash: tab[(n-1) & hash]
 a tab element:
