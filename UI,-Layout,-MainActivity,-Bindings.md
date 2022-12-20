@@ -1,13 +1,13 @@
-- [Basic](#basic)
-  * [Samples:](#samples-)
-    + [Snackbar](#snackbar)
-    + [Some UI components in a layout file](#some-ui-components-in-a-layout-file)
+- [Activity <-> Layout](#activity-----layout)
+  * [Basic](#basic)
     + [`<string>` parameters](#--string---parameters)
-- [ViewBinding](#viewbinding)
+  * [ViewBinding](#viewbinding)
     + [Activity](#activity)
     + [Fragment](#fragment)
+- [UI components](#ui-components)
+  * [Snackbar](#snackbar)
+  * [RecycleView for a scrollable list](#recycleview-for-a-scrollable-list)
 - [App theme, app icon, polished user experience](#app-theme--app-icon--polished-user-experience)
-- [RecycleView for a scrollable list](#recycleview-for-a-scrollable-list)
 
 # Activity <-> Layout
 ## Basic
