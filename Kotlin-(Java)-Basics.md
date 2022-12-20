@@ -12,6 +12,8 @@
     + [Data class](#data-class)
 - [Misc](#misc)
     + [HashMap](#hashmap)
+    + [Soft, Weak and Phantom References](#soft--weak-and-phantom-references)
+***
 
 # Basics
 <br>
@@ -424,6 +426,10 @@ a tab element:
   
 [get() source code](https://github.com/openjdk/jdk/blob/a37de62d9ddadf1490ee59bd03224e8cea70a75b/src/java.base/share/classes/java/util/HashMap.java#L573)
 
+### Soft, Weak and Phantom References
 
+[How I Learned to Stop Worrying and Love OutOfMemoryError ](https://www.kdgregory.com/index.php?page=java.refobj)
+  
+TBD
 
 
