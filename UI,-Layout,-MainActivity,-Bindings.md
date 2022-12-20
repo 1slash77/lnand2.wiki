@@ -88,7 +88,7 @@ tipResultView.text = getString(R.string.tip_amount, formattedTip)
 ```
 
   
-# ViewBinding
+## ViewBinding
 
 ```gradle
 android {
