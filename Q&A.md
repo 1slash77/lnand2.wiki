@@ -1,4 +1,4 @@
-[[Areas to learn]](https://github.com/1slash77/lnand2/wiki/Areas-to-learn)
+# Part1
   
 |N|Question|Area|Answer|
 |-|-|-|-|
