@@ -1,9 +1,9 @@
 - [Basics](#basics)
   * [Primitive Data Types](#primitive-data-types)
   * [Visibility Modifiers](#visibility-modifiers)
-  * [.equals() & .hashCode()](#equals-----hashcode--)
-    + [.equals()](#equals--)
-    + [.hashCode()](#hashcode--)
+  * [_equals() & _hashCode()](#-equals------hashcode--)
+    + [_equals()](#-equals--)
+    + [_hashCode()](#-hashcode--)
     + [Implementation for a custom class](#implementation-for-a-custom-class)
 - [Classes](#classes)
   * [Java](#java)
@@ -67,8 +67,8 @@
 
 <br>
 
-## .equals() & .hashCode()
-### .equals()
+## _equals() & _hashCode()
+### _equals()
 
 |Equality|Java|Kotlin|
 |-|-|-|
@@ -101,7 +101,7 @@ public open operator fun equals(other: Any?): Boolean
 
 Read more about [equality](https://kotlinlang.org/docs/equality.html) in Kotlin.
 
-### .hashCode()
+### _hashCode()
 
 ```kotlin
 
