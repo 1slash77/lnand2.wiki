@@ -156,7 +156,8 @@ TBD??????????????
   <br>
 Create a layout for items, **File > New > Layout Resource File**
 [[images/recycle_view2.png]]
-
+  
+`list_item.xml`
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
