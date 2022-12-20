@@ -1,3 +1,13 @@
+- [Basics](#basics)
+  * [Primitive Data Types](#primitive-data-types)
+  * [Visibility Modifiers](#visibility-modifiers)
+  * [.equals() & .hashCode()](#equals-----hashcode--)
+    + [.equals()](#equals--)
+    + [.hashCode()](#hashcode--)
+    + [Implementation for a custom class](#implementation-for-a-custom-class)
+- [Misc](#misc)
+    + [HashMap](#hashmap)
+
 # Basics
 <br>
 
@@ -135,6 +145,24 @@ where Objects.hashCode() is
     }
 
 ```
+<BR>
+
+# Misc
+### HashMap
+Initial capacity: 2^4 (16)
+payload: 0.75
+threshold: 12
+next capacity: 2^5 (32)
+
+A tab index for a key's hash: tab[(n-1) & hash]
+a tab element:
+ - Node<K,V>, next
+ - TreeNode
+
+[put() source code](https://github.com/openjdk/jdk/blob/a37de62d9ddadf1490ee59bd03224e8cea70a75b/src/java.base/share/classes/java/util/HashMap.java#L631)
+  
+[get() source code](https://github.com/openjdk/jdk/blob/a37de62d9ddadf1490ee59bd03224e8cea70a75b/src/java.base/share/classes/java/util/HashMap.java#L573)
+
 
 
 
