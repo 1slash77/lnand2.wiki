@@ -139,6 +139,8 @@ TBD??????????????
 [Create a more polished user experience](https://developer.android.com/codelabs/basic-android-kotlin-training-polished-user-experience#0)
   
 # RecycleView for a scrollable list
+Steps:
+ - Add recycle view component into layout, [example](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/ede9a767f427438554cc06c312eb78a503544306/u2_Layouts/MyAffirmations/app/src/main/res/layout/activity_main.xml#L10)
 
 [[images/recycle_view1.png]]
   
