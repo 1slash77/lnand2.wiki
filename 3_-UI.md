@@ -7,6 +7,7 @@
 - [UI components](#ui-components)
   * [Snackbar](#snackbar)
   * [RecycleView for a scrollable list](#recycleview-for-a-scrollable-list)
+  * [Top bar Menu](#top-bar-menu)
 - [App theme, app icon, polished user experience](#app-theme--app-icon--polished-user-experience)
 - [LiveData](#livedata)
 - [@BindingAdapter](#-bindingadapter)
