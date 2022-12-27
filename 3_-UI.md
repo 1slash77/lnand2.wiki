@@ -156,6 +156,9 @@ Info:
 ,
 [Vertical and Horizontal layouts for item_list.xml](https://github.com/1slash77/01_AndroidBasicsInKotlin/tree/main/u2_Layouts/Dogglers/app/src/main/res/layout)
 
+## Top bar Menu
+[Training](https://developer.android.com/codelabs/basic-android-kotlin-training-activities-intents?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fandroid-basics-kotlin-unit-3-pathway-1%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fbasic-android-kotlin-training-activities-intents#7)
+
 <br>
   
 # App theme, app icon, polished user experience
