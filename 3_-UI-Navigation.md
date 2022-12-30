@@ -37,3 +37,8 @@
 [source](https://github.com/1slash77/01_AndroidBasicsInKotlin/blob/9aa26ae52b185b7e6fd0f70b3d5c2f390fca2792/u3_Navigation/Words-app-starter/app/src/main/java/com/example/wordsapp/WordAdapter.kt#L88)
   
 <br>
+
+# Lifecycle
+## Activity
+
+[[images/activity_lifecycle.png]]
