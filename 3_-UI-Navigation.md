@@ -42,3 +42,4 @@
 ## Activity
 
 [[images/activity_lifecycle.png]]
+[The activity lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle)
