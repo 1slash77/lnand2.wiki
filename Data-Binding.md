@@ -21,5 +21,34 @@ class MainActivity : AppCompatActivity() {
 
         // Use Data Binding to get reference to the views
         binding = DataBindingUtil.setContentView(this, R.layout.activity_main)
+
+        // Initialize data variable in the view
+        // It's NOT live data, so you must update it every time
+        binding.revenue = revenue
     }
+```
+  
+`activity_main.xml`
+
+```xml
+...
+    <data>
+        <variable
+            name="revenue"
+            type="Integer" />
+
+        <variable
+            name="amountSold"
+            type="Integer" />
+    </data>
+
+...
+
+        <TextView
+            ...
+            android:text='@{"$" + revenue.toString()}' // Use revenue value
+            ...
+            tools:text="$92" />
+
+
 ```
