@@ -125,6 +125,10 @@ class MainActivity : AppCompatActivity() {
 
 ### Fragment
 TBD??????????????
+  
+## DataBinding
+
+[DataBinding code lab](https://developer.android.com/codelabs/android-databinding#2)
 
 # UI components
 ## Snackbar
