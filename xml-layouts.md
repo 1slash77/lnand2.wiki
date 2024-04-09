@@ -1,3 +1,6 @@
+[Is there a difference between `;` and `&&` and `|`? [duplicate]](https://unix.stackexchange.com/questions/159489/is-there-a-difference-between-and-and)
+<br>
+<br>
 
 [LinearLayout guide1](https://developer.alexanderklimov.ru/android/layout/linearlayout.php)<br>
 [Основы создания интерфейса на xml](https://metanit.com/java/android/3.1.php)<br>
