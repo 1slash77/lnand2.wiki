@@ -14,6 +14,9 @@
 <br>
 [How to set width/height for any widget through Theme in Android](https://stackoverflow.com/questions/7329986/how-to-set-width-height-for-any-widget-through-theme-in-android)
 <br>
+[Custom button in Android using XML Styles](https://stackoverflow.com/questions/18507351/how-to-create-custom-button-in-android-using-xml-styles)
+
+
 
 ```
 System.out.println(String.format("0x%08X", 1));
