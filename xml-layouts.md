@@ -1,6 +1,19 @@
 
 [LinearLayout guide1](https://developer.alexanderklimov.ru/android/layout/linearlayout.php)<br>
-[Основы создания интерфейса на xml](https://metanit.com/java/android/3.1.php)
+[Основы создания интерфейса на xml](https://metanit.com/java/android/3.1.php)<br>
+<br>
+[What's the difference between android:height and android:layout_height?](https://stackoverflow.com/questions/17391055/whats-the-difference-between-androidheight-and-androidlayout-height)
+<br>
+[Maximum width and height for ImageView in Android](https://stackoverflow.com/questions/4270394/maximum-width-and-height-for-imageview-in-android)
+<br>
+[how to make a view grow to fill available space?](https://stackoverflow.com/questions/5406092/android-how-to-make-a-view-grow-to-fill-available-space)
+<br>
+[How to set width/height for any widget through Theme in Android](https://stackoverflow.com/questions/7329986/how-to-set-width-height-for-any-widget-through-theme-in-android)
+<br>
+
+
+
+
 
 
 
