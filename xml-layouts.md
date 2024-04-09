@@ -15,7 +15,9 @@
 [How to set width/height for any widget through Theme in Android](https://stackoverflow.com/questions/7329986/how-to-set-width-height-for-any-widget-through-theme-in-android)
 <br>
 
-
+```
+System.out.println(String.format("0x%08X", 1));
+```
 
 
 
