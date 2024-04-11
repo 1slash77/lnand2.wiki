@@ -15,7 +15,8 @@
 [How to set width/height for any widget through Theme in Android](https://stackoverflow.com/questions/7329986/how-to-set-width-height-for-any-widget-through-theme-in-android)
 <br>
 [Custom button in Android using XML Styles](https://stackoverflow.com/questions/18507351/how-to-create-custom-button-in-android-using-xml-styles)
-
+<br>
+[Add custom tile to QS](https://www.figma.com/file/H4o0dwkQDFvoNJ0ZbXz3OY/AOSP?type=design&node-id=666-48047&mode=design&t=p3MmEmwVRlTHtTKb-0)
 
 
 ```
