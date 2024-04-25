@@ -21,6 +21,7 @@
 
 ```
 System.out.println(String.format("0x%08X", 1));
+String str = String.format("%,d", no);
 ```
 
 
