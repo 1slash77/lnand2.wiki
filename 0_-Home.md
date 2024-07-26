@@ -28,3 +28,7 @@
 [Kotlin-Algorithms-and-Design-Patterns (github)](https://github.com/evitwilly/Kotlin-Algorithms-and-Design-Patterns)
 
 ![](https://developer.android.com/static/codelabs/android-room-with-a-view-kotlin/img/a70aca8d4b737712.png)
+br
+br
+br
+[Захват пакетов с tcpdump](https://wiki.merionet.ru/articles/zaxvat-paketov-s-tcpdump-rukovodstvo-s-primerami)
